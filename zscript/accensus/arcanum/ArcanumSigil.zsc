@@ -49,8 +49,8 @@ class ArcanumSigil : HDActor abstract
 	{
 		if (arcanum_debug)
 		{
-			AceCore.DrawCollisionBox(self);
-			AceCore.DrawXYZ(self);
+			HDCore.DrawCollisionBox(self);
+			HDCore.DrawXYZ(self);
 		}
 
 		if (HasTriggered && ReactionTime <= 0 || !HasTriggered && GetAge() >= 35 * 30)
@@ -189,7 +189,8 @@ class ArcanumRuneSlot : Actor
 	{
 		if (arcanum_debug)
 		{
-			AceCore.DrawCollisionBox(self);
+			HDCore.DrawCollisionBox(self);
+			HDCore.DrawXYZ(self);
 		}
 
 		let Sigil = ArcanumSigil(master);

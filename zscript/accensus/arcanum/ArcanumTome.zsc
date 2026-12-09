@@ -43,7 +43,7 @@ class HDArcanumTome : HDWeapon
 		}
 
 		int curBlues = owner.CountInv('HealingMagic');
-		bool hasCube = AceCore.CheckForItem(owner, 'HDSoulCube');
+		bool hasCube = HDCore.CheckForItem(owner, 'HDSoulCube');
 		if (curBlues > 0 && WeaponStatus[ATProp_Mana] < HDHM_BALL)
 		{
 			double baseSpeed = HDHM_BALL / (35 * 60 * (hasCube ? 15.0 : 20.0));
@@ -216,7 +216,7 @@ class HDArcanumTome : HDWeapon
 		
 		sb.DrawString(DescFont, selSpell.GetTechnicalInfo(), (-40, yOff + 20), sb.DI_SCREEN_CENTER | sb.DI_TEXT_ALIGN_LEFT, Font.CR_OLIVE);
 
-		double mult = AceCore.CheckForItem(hpl, "HDSoulCube") ? 0.80 : 1.0;
+		double mult = HDCore.CheckForItem(hpl, "HDSoulCube") ? 0.80 : 1.0;
 		int cost = int(selSpell.GetManaCost() * mult);
 
 		string str = String.Format(loc("$ARCANUM_COSTCOLOR"), cost);
@@ -584,7 +584,7 @@ class HDArcanumTome : HDWeapon
 
 				let plr = HDPlayerPawn(self);
 
-				double mult = AceCore.CheckForItem(plr, "HDSoulCube") ? 0.80 : 1.0;
+				double mult = HDCore.CheckForItem(plr, "HDSoulCube") ? 0.80 : 1.0;
 				int cost = int(selSpell.GetManaCost() * mult);
 				if (invoker.WeaponStatus[ATProp_Mana] >= cost)
 				{

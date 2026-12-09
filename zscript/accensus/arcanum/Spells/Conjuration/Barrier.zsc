@@ -178,7 +178,11 @@ class ArcanumBarrier : Actor
 	{
 		A_Stop();
 
-		//AceCore.DrawXYZ(self);
+		if (arcanum_debug)
+		{
+			HDCore.DrawCollisionBox(self);
+			HDCore.DrawXYZ(self);
+		}
 
 		Super.Tick();
 	}
