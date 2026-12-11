@@ -521,25 +521,14 @@ class HDArcanumTome : HDWeapon
 				player.GetPSPrite(PSP_WEAPON).frame = random(1, 3);
 				FLineTraceData Data;
 
-				// Spread the LineTrace out a bit both horizontally as well as vertically
-				for (int x = -4; x <= 4; x++)
+				LineTrace(angle, 192, pitch, TRF_NOSKY | TRF_ALLACTORS, height * HDCONST_EYEHEIGHT, 0, 0, Data);
+
+				if (Data.HitType == Data.TRACE_HitActor && Data.HitActor is 'ArcanumRuneSlot')
 				{
-					for (int y = -4; y <= 4; y++)
-					{
-						LineTrace(angle + x, 192, pitch + y, TRF_NOSKY | TRF_ALLACTORS, player.viewheight, 0, 0, Data);
+					let runeSlot = ArcanumRuneSlot(Data.HitActor);
+					let sigil = ArcanumSigil(runeSlot.master);
 
-						if (Data.HitType == Data.TRACE_HitActor && Data.HitActor is 'ArcanumRuneSlot')
-						{
-							let runeSlot = ArcanumRuneSlot(Data.HitActor);
-							let sigil = ArcanumSigil(runeSlot.master);
-	
-							if (sigil && sigil.master == self) runeSlot.ActivateRune(self);
-
-							break;
-						}
-					}
-
-					if (Data.HitType == Data.TRACE_HitActor && Data.HitActor is 'ArcanumRuneSlot') break;
+					if (sigil && sigil.master == self) runeSlot.ActivateRune(self);
 				}
 			}
 			ARCT A 2;
