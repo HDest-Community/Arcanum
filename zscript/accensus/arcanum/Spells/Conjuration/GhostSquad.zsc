@@ -8,9 +8,9 @@ class GhostSquadSpell : ArcanumSpell
 	override string GetDescription()
 	{
 		int count = int(1 + 2 * GetExperienceFactor());
-		return String.Format(loc("$CONJURATION_GHOSTSQUAD_DESC"), count, count > 1 ? loc("$CONJURATION_GHOSTSQUAD_DESC2") : "");
+		return String.Format(StringTable.Localize("$CONJURATION_GHOSTSQUAD_DESC"), count, count > 1 ? StringTable.Localize("$CONJURATION_GHOSTSQUAD_DESC2") : "");
 	}
-	override string GetTechnicalInfo() { return loc("$CONJURATION_GHOSTSQUAD_INFO"); }
+	override string GetTechnicalInfo() { return StringTable.Localize("$CONJURATION_GHOSTSQUAD_INFO"); }
 	override int GetMaxExperience() { return 60; }
 	override class<ArcanumSigil> GetSigil() { return 'GhostSquadSigil'; }
 }

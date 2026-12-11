@@ -2,11 +2,11 @@ class VoidstormSpell : ArcanumSpell
 {
 	override int GetIndex() { return 50; }
 	override class<ArcanumSpellTree> GetTree() { return 'ArcanumTreeDestruction'; }
-	override string GetName() { return loc("$DESTRUCTION_VOIDSTORM_NAME"); }
+	override string GetName() { return StringTable.Localize("$DESTRUCTION_VOIDSTORM_NAME"); }
 	override int GetSpellType() { return SType_Targeted; }
 	override int GetManaCost() { return 200; }
-	override string GetDescription() { return loc("$DESTRUCTION_VOIDSTORM_DESC"); }
-	override string GetTechnicalInfo() { return loc("$DESTRUCTION_VOIDSTORM_INFO"); }
+	override string GetDescription() { return StringTable.Localize("$DESTRUCTION_VOIDSTORM_DESC"); }
+	override string GetTechnicalInfo() { return StringTable.Localize("$DESTRUCTION_VOIDSTORM_INFO"); }
 	override int GetMaxExperience() { return 0; }
 	override class<ArcanumSigil> GetSigil() { return 'VoidstormSigil'; }
 }

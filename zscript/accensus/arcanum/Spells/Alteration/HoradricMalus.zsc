@@ -2,11 +2,11 @@ class HoradricMalusSpell : ArcanumSpell
 {
 	override int GetIndex() { return 40; }
 	override class<ArcanumSpellTree> GetTree() { return 'ArcanumTreeAlteration'; }
-	override string GetName() { return loc("$ALTERATION_HORADRICMALUS_NAME"); }
+	override string GetName() { return StringTable.Localize("$ALTERATION_HORADRICMALUS_NAME"); }
 	override int GetSpellType() { return SType_SelfOrMass | SType_Targeted; }
 	override int GetManaCost() { return 60; }
-	override string GetDescription() { return String.Format(loc("$ALTERATION_HORADRICMALUS_DESC"), int(35 + 45 * GetExperienceFactor())); }
-	override string GetTechnicalInfo() { return loc("$ALTERATION_HORADRICMALUS_INFO"); }
+	override string GetDescription() { return String.Format(StringTable.Localize("$ALTERATION_HORADRICMALUS_DESC"), int(35 + 45 * GetExperienceFactor())); }
+	override string GetTechnicalInfo() { return StringTable.Localize("$ALTERATION_HORADRICMALUS_INFO"); }
 	override int GetMaxExperience() { return 100; }
 	override class<ArcanumSigil> GetSigil() { return 'HoradricMalusSigil'; }
 }

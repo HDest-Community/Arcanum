@@ -2,11 +2,11 @@ class HolyForceSpell : ArcanumSpell
 {
 	override int GetIndex() { return 10; }
 	override class<ArcanumSpellTree> GetTree() { return 'ArcanumTreeConjuration'; }
-	override string GetName() { return loc("$CONJURATION_HOLYFORCE_NAME"); }
+	override string GetName() { return StringTable.Localize("$CONJURATION_HOLYFORCE_NAME"); }
 	override int GetSpellType() { return SType_SelfOrMass; }
 	override int GetManaCost() { return 40; }
-	override string GetDescription() { return String.Format(loc("$CONJURATION_HOLYFORCE_DESC")); }
-	override string GetTechnicalInfo() { return loc("$CONJURATION_HOLYFORCE_INFO"); }
+	override string GetDescription() { return String.Format(StringTable.Localize("$CONJURATION_HOLYFORCE_DESC")); }
+	override string GetTechnicalInfo() { return StringTable.Localize("$CONJURATION_HOLYFORCE_INFO"); }
 	override int GetMaxExperience() { return 0; }
 	override class<ArcanumSigil> GetSigil() { return 'HolyForceSigil'; }
 }

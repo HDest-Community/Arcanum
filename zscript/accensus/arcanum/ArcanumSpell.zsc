@@ -82,15 +82,6 @@ class ArcanumSpell abstract play
 	abstract int GetMaxExperience() const;
 	abstract class<ArcanumSigil> GetSigil() const;	
 	virtual ui void DrawHudStuff(HDStatusBar sb, HDPlayerPawn hpl, HDArcanumTome tome) { }
-	
-	// Made to make localization much easier. Taken from Lithium. - [tedthepraimortis]
-	static clearScope string loc(string nm) { 
-		if(nm.charat(0)=="$"){
-			nm = nm.mid(1);
-		}
-		string rtrn=StringTable.localize(nm, false);
-		return rtrn!=nm?rtrn:""..rtrn.." doesn't exist! try inputting it into the language lump or checking your spelling!";
-	}
 
 	// [Ace; 17.01.22] This is currently unused because I've opted for a threshold system rather than a time duration.
 	// HDest is a slow mod so half the time the effects expire before you've made use of them or they require you to know in advance that you'd need them.

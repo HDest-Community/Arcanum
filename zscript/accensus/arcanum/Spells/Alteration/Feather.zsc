@@ -2,11 +2,11 @@ class FeatherSpell : ArcanumSpell
 {
 	override int GetIndex() { return 50; }
 	override class<ArcanumSpellTree> GetTree() { return 'ArcanumTreeAlteration'; }
-	override string GetName() { return loc("$ALTERATION_FEATHER_NAME"); }
+	override string GetName() { return StringTable.Localize("$ALTERATION_FEATHER_NAME"); }
 	override int GetSpellType() { return SType_Targeted; }
 	override int GetManaCost() { return 20; }
-	override string GetDescription() { return String.Format(loc("$ALTERATION_FEATHER_DESC")); }
-	override string GetTechnicalInfo() { return loc("$ALTERATION_FEATHER_INFO"); }
+	override string GetDescription() { return String.Format(StringTable.Localize("$ALTERATION_FEATHER_DESC")); }
+	override string GetTechnicalInfo() { return StringTable.Localize("$ALTERATION_FEATHER_INFO"); }
 	override int GetMaxExperience() { return 0; }
 	override class<ArcanumSigil> GetSigil() { return 'FeatherSigil'; }
 }

@@ -2,11 +2,11 @@ class FarReachSpell : ArcanumSpell
 {
 	override int GetIndex() { return 0; }
 	override class<ArcanumSpellTree> GetTree() { return 'ArcanumTreeAlteration'; }
-	override string GetName() { return loc("$ALTERATION_FARREACH_NAME"); }
+	override string GetName() { return StringTable.Localize("$ALTERATION_FARREACH_NAME"); }
 	override int GetSpellType() { return SType_Targeted; }
 	override int GetManaCost() { return 10; }
-	override string GetDescription() { return String.Format(loc("$ALTERATION_FARREACH_DESCRIPTION"), 20 + 40 * GetExperienceFactor()); }
-	override string GetTechnicalInfo() { return loc("ALTERATION_FARREACH_INFO"); }
+	override string GetDescription() { return String.Format(StringTable.Localize("$ALTERATION_FARREACH_DESCRIPTION"), 20 + 40 * GetExperienceFactor()); }
+	override string GetTechnicalInfo() { return StringTable.Localize("ALTERATION_FARREACH_INFO"); }
 	override int GetMaxExperience() { return 250; }
 	override class<ArcanumSigil> GetSigil() { return 'FarReachSigil'; }
 }

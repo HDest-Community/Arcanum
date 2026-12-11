@@ -2,11 +2,11 @@ class FireballSpell : ArcanumSpell
 {
 	override int GetIndex() { return 0; }
 	override class<ArcanumSpellTree> GetTree() { return 'ArcanumTreeDestruction'; }
-	override string GetName() { return loc("$DESTRUCTION_FIREBALL_NAME"); }
+	override string GetName() { return StringTable.Localize("$DESTRUCTION_FIREBALL_NAME"); }
 	override int GetSpellType() { return SType_Targeted; }
 	override int GetManaCost() { return 2; }
-	override string GetDescription() { return String.Format(loc("$DESTRUCTION_FIREBALL_DESC"), int(5 + 45 * GetExperienceFactor())); }
-	override string GetTechnicalInfo() { return loc("$DESTRUCTION_FIREBALL_INFO"); }
+	override string GetDescription() { return String.Format(StringTable.Localize("$DESTRUCTION_FIREBALL_DESC"), int(5 + 45 * GetExperienceFactor())); }
+	override string GetTechnicalInfo() { return StringTable.Localize("$DESTRUCTION_FIREBALL_INFO"); }
 	override int GetMaxExperience() { return 300; }
 	override class<ArcanumSigil> GetSigil() { return 'FireballSigil'; }
 }

@@ -2,11 +2,11 @@ class DisplacementSpell : ArcanumSpell
 {
 	override int GetIndex() { return 70; }
 	override class<ArcanumSpellTree> GetTree() { return 'ArcanumTreeAlteration'; }
-	override string GetName() { return loc("$ALTERATION_DISPLACEMENT_NAME"); }
+	override string GetName() { return StringTable.Localize("$ALTERATION_DISPLACEMENT_NAME"); }
 	override int GetSpellType() { return SType_SelfOrMass; }
 	override int GetManaCost() { return 30; }
-	override string GetDescription() { return loc("$ALTERATION_DISPLACEMENT_DESC"); }
-	override string GetTechnicalInfo() { return loc("$ALTERATION_DISPLACEMENT_INFO"); }
+	override string GetDescription() { return StringTable.Localize("$ALTERATION_DISPLACEMENT_DESC"); }
+	override string GetTechnicalInfo() { return StringTable.Localize("$ALTERATION_DISPLACEMENT_INFO"); }
 	override int GetMaxExperience() { return 0; }
 	override class<ArcanumSigil> GetSigil() { return 'DisplacementSigil'; }
 }
